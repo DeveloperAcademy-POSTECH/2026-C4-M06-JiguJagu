@@ -1,9 +1,11 @@
 
 <div align="center">
 
-# 오래입자구
-
-<img src="ReadmeAssets/app_icon.png" width="180" alt="오래입자구 앱 아이콘">
+<div align="center">
+  <img src="ReadmeAssets/app_name.png" width="250" alt="오래입자구">
+  <br><br>
+  <img src="ReadmeAssets/app_icon.png" width="180" alt="오래입자구 앱 아이콘">
+</div>
 
 **소중한 옷을 더 오래, 지속 가능한 의류 생활의 시작**
 
