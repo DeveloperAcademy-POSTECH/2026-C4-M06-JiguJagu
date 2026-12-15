@@ -173,7 +173,7 @@
 | Cue | KIWI | Mason | Sido | Ssu | Won |
 | :---: | :---: | :---: | :---: | :---: | :---: |
 | 채유성 | 정경원 | 이민혁 | 김시아 | 유재선 | 이원창 |
-| [@yuseongchae](https://github.com/yuseongchae) | [@jjkus1013](https://github.com/jjkus1013) | [@decl5th](https://github.com/decl5th) | [@xiadot](https://github.com/xiadot) | [@Sunnnny-ssu-ADA](https://github.com/Sunnnny-ssu-ADA) | TBU |
+| [@yuseongchae](https://github.com/yuseongchae) | [@jjkus1013](https://github.com/jjkus1013) | [@decl5th](https://github.com/decl5th) | [@xiadot](https://github.com/xiadot) | [@Sunnnny-ssu-ADA](https://github.com/Sunnnny-ssu-ADA) | [@wondrone0113](https://github.com/wondrone0113) |
 
 </div>
 
